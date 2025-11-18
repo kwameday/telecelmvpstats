@@ -1,18 +1,18 @@
 {
-  "period": "October 21, 2025 to November 13, 2025",
+  "period": "October 21, 2025 to November 18, 2025",
   "summary": {
-    "totalTransactions": 114,
-    "successfulTransactions": 106,
-    "gmv": 4533,
-    "aov": 32.58,
+    "totalTransactions": 162,
+    "successfulTransactions": 150,
+    "gmv": 6516,
+    "aov": 34.52,
     "highestOrder": 200,
-    "successfulCashback": 102,
-    "totalCashback": 88.40,
-    "avgCashback": 0.66,
+    "successfulCashback": 143,
+    "totalCashback": 125.66,
+    "avgCashback": 0.70,
     "highestCashback": 4,
-    "totalUsers": 115,
-    "uniqueUsers": 104,
-    "repeatUsers": 11
+    "totalUsers": 158,
+    "uniqueUsers": 144,
+    "repeatUsers": 14
   },
   "leaderboard": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "rank": 8,
-      "phone": "020xxxx230",
+      "phone": "020xxxx2302",
       "cashback": 2.40
     },
     {
@@ -247,7 +247,7 @@
       19,
       1
     ],
-    [
+     [
       "13-Nov",
       14,
       14,
@@ -261,6 +261,36 @@
       14,
       13,
       1
+    ],
+    [
+      "17-Nov",
+      22,
+      21,
+      1118.0,
+      53.24,
+      120.0,
+      20,
+      21.56,
+      1.08,
+      2.40,
+      22,
+      21,
+      1
+    ],
+    [
+      "18-Nov",
+      25,
+      23,
+      865.0,
+      37.61,
+      80.0,
+      21,
+      15.70,
+      0.75,
+      1.60,
+      21,
+      19,
+      2
     ]
   ]
 }
