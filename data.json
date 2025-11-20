@@ -10,9 +10,9 @@
     "totalCashback": 155.86,
     "avgCashback": 0.73,
     "highestCashback": 4,
-    "totalUsers": 183,
-    "uniqueUsers": 168,
-    "repeatUsers": 15
+    "totalUserCount": 183,
+    "uniqueUsers": 101,
+    "repeatUsers": 39
   },
   "leaderboard": [
     {
